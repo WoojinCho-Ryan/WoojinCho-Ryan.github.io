@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Woojin (Ryan) Cho</title>
-  <meta name="description" content="Personal website of Woojin (Ryan) Cho — Computer Science & Engineering student at Seoul National University." />
+  <meta name="description" content="Woojin (Ryan) Cho is an undergraduate at Seoul National University working on faithful and monitorable AI, AI safety, and mechanistic interpretability." />
   <meta name="theme-color" content="#121212" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -15,70 +15,117 @@
     <nav class="nav" aria-label="Primary">
       <a class="nav__brand" href="#main">Woojin&nbsp;Cho</a>
       <ul class="nav__list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#cv">CV</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <!-- 1 & 2. Name, major, short bio + profile photo -->
-    <section id="about" class="hero" aria-labelledby="hero-title">
-      <img
-        class="hero__photo"
-        src="assets/profile.jpg"
-        alt="Portrait of Woojin (Ryan) Cho"
-        width="180"
-        height="180"
-        onerror="this.onerror=null; this.src='assets/profile.png';"
-      />
+    <section class="hero" aria-labelledby="hero-title">
       <div class="hero__text">
         <h1 id="hero-title">Woojin (Ryan) Cho</h1>
-        <p class="hero__tagline">Computer Science &amp; Engineering, Mathematical Sciences<br />Seoul National University</p>
         <p class="hero__bio">
-          I'm an undergraduate at Seoul National University studying
-          Computer Science &amp; Engineering and Mathematical Sciences. My
-          research interests are faithful &amp; monitorable AI, AI safety,
-          and mechanistic interpretability — where rigorous theory meets
-          practical engineering.
+          I'm an undergraduate at Seoul National University studying Computer
+          Science &amp; Engineering and Mathematical Sciences. I'm a research
+          intern in the Human-Oriented Language Intelligence Lab, advised by
+          Prof. Yohan Jo.
+        </p>
+        <p class="hero__bio">
+          My research interests are faithful &amp; monitorable AI, AI safety,
+          and mechanistic interpretability.
         </p>
         <ul class="hero__links" aria-label="Profiles">
           <li><a href="mailto:f5foehn@snu.ac.kr">Email</a></li>
+          <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
           <li><a href="https://github.com/WoojinCho-Ryan" rel="me noopener">GitHub</a></li>
-          <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         </ul>
       </div>
+      <img class="hero__photo" src="assets/profile-640.jpg" alt="Portrait of Woojin (Ryan) Cho" width="180" height="180" />
     </section>
 
-    <!-- 3. Contact -->
-    <section id="contact" class="section" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <ul class="contact-list">
-        <li>
-          <span class="contact-list__label">Email</span>
-          <a href="mailto:f5foehn@snu.ac.kr">f5foehn@snu.ac.kr</a>
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <ul class="timeline">
+        <li class="timeline__item timeline__item--paper">
+          <a class="paper-thumb" href="assets/k-webarena.jpg">
+            <img src="assets/k-webarena-thumb.jpg" width="640" height="617" alt="Screenshots of the six K-WebArena sites. Opens the full figure." />
+          </a>
+          <div class="paper-body">
+            <h3 class="paper-title">K-WebArena: Evaluating Web Navigation Agents on Korean Websites</h3>
+            <p class="timeline__desc">
+              <strong>Woojin Cho</strong>, Dongkeun Yoon, Nahyun Lee, Guijin Son,
+              Eunsu Kim, Jaewon Cho, Haneul Yoo, Jaeyeon Kim, Seungone Kim
+            </p>
+            <p class="timeline__desc paper-venue">Preprint, 2026 <a href="https://github.com/WoojinCho-Ryan/K-WebArena" rel="noopener">GitHub</a></p>
+            <p class="timeline__desc">
+              A benchmark of 1,081 tasks on six self-hosted Korean web services.
+              The strongest of the seven LLMs we evaluate solves 62.8% of them.
+            </p>
+          </div>
         </li>
-        <li>
-          <span class="contact-list__label">GitHub</span>
-          <a href="https://github.com/WoojinCho-Ryan" rel="me noopener">github.com/WoojinCho-Ryan</a>
+        <li class="timeline__item timeline__item--paper">
+          <a class="paper-thumb" href="assets/negation.png">
+            <img src="assets/negation-thumb.png" width="640" height="640" alt="Diagram of a prediction moving from Madrid to Paris under negation. Opens the full figure." />
+          </a>
+          <div class="paper-body">
+            <h3 class="paper-title">How Do LLMs Change Predictions Under Negation?</h3>
+            <p class="timeline__desc">
+              Jongwook Yoon*, Jongwon Lim*, Sungjib Lim, <strong>Woojin Cho</strong>, Yohan&nbsp;Jo
+            </p>
+            <p class="timeline__desc paper-venue">Preprint, 2026 <a href="https://arxiv.org/abs/2610.09571" rel="noopener">arXiv</a></p>
+            <p class="timeline__desc">
+              LLMs handle negation by suppressing the original answer and
+              promoting a favored alternative. When the suppression is too weak,
+              they repeat the original answer.
+            </p>
+          </div>
         </li>
-        <li>
-          <span class="contact-list__label">Location</span>
-          <span>Seoul, South Korea</span>
+      </ul>
+      <p class="note">* Equal contribution</p>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <h2 id="experience-title">Research Experience</h2>
+      <ul class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__top">
+            <span class="timeline__title">Human-Oriented Language Intelligence Lab, SNU</span>
+            <span class="timeline__meta">Jun 2026 – Present</span>
+          </div>
+          <p class="timeline__desc">
+            Undergraduate research intern, advised by Prof. Yohan Jo. I
+            contribute to projects on why LLMs' self-reports diverge from their
+            behavior and how LLMs change their predictions under negation.
+          </p>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__top">
+            <span class="timeline__title">Research mentorship with Seungone Kim</span>
+            <span class="timeline__meta">Feb 2026 – Oct 2026</span>
+          </div>
+          <p class="timeline__desc">
+            Built reproducible Docker-based environments and Korea-specific
+            tasks for evaluating web navigation agents.
+          </p>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__top">
+            <span class="timeline__title">Language &amp; Data Intelligence Lab, SNU</span>
+            <span class="timeline__meta">Sep 2025 – Jan 2026</span>
+          </div>
+          <p class="timeline__desc">
+            Undergraduate research intern, advised by Prof. Seung-won Hwang.
+            Designed a structured schema bridging natural-language math and
+            formal logic in Lean 4.
+          </p>
         </li>
       </ul>
     </section>
 
-    <!-- 4. CV: Education, Skills, Experience -->
-    <section id="cv" class="section" aria-labelledby="cv-title">
-      <div class="section__head">
-        <h2 id="cv-title">CV</h2>
-        <a class="button" href="assets/cv.pdf" target="_blank" rel="noopener">Download PDF</a>
-      </div>
-
-      <h3 class="subhead">Education</h3>
+    <section id="education" class="section" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
       <ul class="timeline">
         <li class="timeline__item">
           <div class="timeline__top">
@@ -87,7 +134,7 @@
           </div>
           <p class="timeline__desc">
             B.S. in Computer Science and Engineering &amp; Mathematical
-            Sciences. Expected graduation Feb 2028.
+            Sciences
           </p>
         </li>
         <li class="timeline__item">
@@ -95,101 +142,12 @@
             <span class="timeline__title">Hansung Science High School</span>
             <span class="timeline__meta">Mar 2021 – Feb 2024</span>
           </div>
-          <p class="timeline__desc">
-            Specialized in Mathematics and Science. Seoul, South Korea.
-          </p>
-        </li>
-      </ul>
-
-      <h3 class="subhead">Publications</h3>
-      <ul class="timeline">
-        <li class="timeline__item">
-          <div class="timeline__top">
-            <span class="timeline__title">K-WebArena: Evaluating Web Navigation Agents on Korean Websites</span>
-            <span class="timeline__meta">Preprint</span>
-          </div>
-          <p class="timeline__desc">
-            <strong>Woojin Cho</strong>, Dongkeun Yoon, Nahyun Lee, Guijin Son,
-            Eunsu Kim, Jaewon Cho, Haneul Yoo, Jaeyeon Kim, Seungone Kim.
-          </p>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__top">
-            <span class="timeline__title">How Do LLMs Change Predictions Under Negation?</span>
-            <span class="timeline__meta">Preprint</span>
-          </div>
-          <p class="timeline__desc">
-            Jongwook Yoon*, Jongwon Lim*, Sungjib Lim, <strong>Woojin Cho</strong>, Yohan Jo.
-            (*Equal contribution)
-            <a href="https://arxiv.org/abs/2610.09571" rel="noopener">arXiv:2610.09571</a>
-          </p>
-        </li>
-      </ul>
-
-      <h3 class="subhead">Skills</h3>
-      <ul class="tags" aria-label="Skills">
-        <li class="tag">Python</li>
-        <li class="tag">C++</li>
-        <li class="tag">Java</li>
-        <li class="tag">Lean 4</li>
-        <li class="tag">Coq</li>
-        <li class="tag">PyTorch</li>
-        <li class="tag">Hugging Face Transformers</li>
-        <li class="tag">NumPy</li>
-        <li class="tag">Pandas</li>
-        <li class="tag">Git / GitHub</li>
-        <li class="tag">Linux</li>
-        <li class="tag">LaTeX</li>
-      </ul>
-
-      <h3 class="subhead">Research Experience</h3>
-      <ul class="timeline">
-        <li class="timeline__item">
-          <div class="timeline__top">
-            <span class="timeline__title">Undergraduate Research Intern — Human-Oriented Language Intelligence Lab, SNU</span>
-            <span class="timeline__meta">Jun 2026 – Present</span>
-          </div>
-          <p class="timeline__desc">
-            Advisor: Prof. Yohan Jo. Contributing to multiple lab projects on
-            the internal mechanisms of LLM behavior, including why LLMs'
-            self-reports diverge from their actual behavior and how LLMs
-            change their predictions under negation, using interpretability
-            methods such as linear probing, activation steering, and logit
-            lens.
-          </p>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__top">
-            <span class="timeline__title">Research Intern (Mentorship) — Korean Web Navigation Benchmark</span>
-            <span class="timeline__meta">Feb 2026 – Oct 2026</span>
-          </div>
-          <p class="timeline__desc">
-            Mentor: Seungone Kim. Built reproducible Docker-based
-            environments for major Korean services (e.g., Naver, Gov24) to evaluate
-            web navigation agents, curated Korea-specific tasks addressing
-            gaps in English-centric benchmarks, and adapted the WebArena
-            framework toward future Computer Use Agents.
-          </p>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__top">
-            <span class="timeline__title">Undergraduate Research Intern — Language &amp; Data Intelligence Lab, SNU</span>
-            <span class="timeline__meta">Sep 2025 – Jan 2026</span>
-          </div>
-          <p class="timeline__desc">
-            Advisor: Prof. Seung-won Hwang. Designed a structured JSON
-            schema bridging natural-language math and formal logic (Lean 4),
-            built a preprocessing pipeline for structured evaluation
-            datasets, and showed that enforcing output structure mitigates
-            logical hallucinations in LLM reasoning.
-          </p>
         </li>
       </ul>
     </section>
 
-    <!-- 5. Activities / Projects (2+) -->
     <section id="projects" class="section" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects &amp; Activities</h2>
+      <h2 id="projects-title">Projects</h2>
       <div class="cards">
         <article class="card">
           <div class="card__head">
@@ -197,44 +155,27 @@
             <span class="card__meta">Spring 2026</span>
           </div>
           <p class="card__desc">
-            Proved a complete non-adaptive analysis of CountSketch
-            (unbiasedness, variance bound, median amplification), derived a
-            conditional-expectation lemma linking adaptive queries to biased
-            noise and the Hardt–Woodruff impossibility theorem, and proposed
-            a formal dictionary to toy models of superposition as an
-            interpretability hazard.
+            Showed how adaptive queries turn CountSketch's mean-zero collision
+            noise into biased noise, and connected this to toy models of
+            superposition.
           </p>
-          <ul class="tags tags--small">
-            <li class="tag">Theory</li>
-            <li class="tag">Randomized Algorithms</li>
-            <li class="tag">Mechanistic Interpretability</li>
-          </ul>
         </article>
-
         <article class="card">
           <div class="card__head">
             <h3 class="card__title">Real-time Visual Perception &amp; Perspective Correction</h3>
             <span class="card__meta">Spring 2024</span>
           </div>
           <p class="card__desc">
-            Implemented a real-time vision algorithm to rectify distorted
-            monitor screens into canonical rectangular views using homography
-            matrix operations, mapping pixel coordinates from a tilted camera
-            feed to a target plane and optimizing the pipeline for video
-            streams robust to jitter and motion blur.
+            Rectified tilted monitor screens in live video into flat,
+            rectangular views using homography.
           </p>
-          <ul class="tags tags--small">
-            <li class="tag">Python</li>
-            <li class="tag">NumPy</li>
-            <li class="tag">Linear Algebra</li>
-          </ul>
         </article>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year">2026</span> Woojin (Ryan) Cho. Built with plain HTML &amp; CSS.</p>
+    <p>&copy; <span id="year">2026</span> Woojin (Ryan) Cho</p>
   </footer>
 
   <script>
